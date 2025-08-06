@@ -4,7 +4,7 @@ A simple Go web server that responds with "Hello, World!".
 
 ## Building and Running with Docker
 
-### Build the Docker image
+### Build the Docker image 
 
 ```bash
 docker build -t go-hello-world .
@@ -18,7 +18,7 @@ docker run -p 8080:8080 go-hello-world
 
 The application will be accessible at http://localhost:8080
 
-## Running Locally
+## Running Locally on your PC
 
 ### Prerequisites
 
